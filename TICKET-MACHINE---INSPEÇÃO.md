@@ -1,4 +1,4 @@
-	Engenharia de Requisitos
+	### Engenharia de Requisitos
 
 Defeito : Informação estranha 
 Nivel: Baixo
@@ -32,7 +32,7 @@ Descrição : O  Projeto não especifica uma alternativa se a maquina não tiver
 
 
 
-Protótipos
+      ###    Protótipos
 
 Defeito : Omissão
               Nível: Alto
@@ -48,7 +48,7 @@ Defeito : Incosistência
               Descrição : Não há  login para guardar o saldo de cada cliente. 
 
 
-Diagrama de Seqüência
+###    Diagrama de Seqüência
 
 Defeito : Incosistência  
               Nível: Alto
